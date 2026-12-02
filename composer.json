@@ -1,0 +1,37 @@
+{
+    "name": "larafony/log-monolog",
+    "description": "Monolog logging library bridge for Larafony Framework",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["larafony", "log", "monolog", "logging", "psr-3"],
+    "authors": [
+        {
+            "name": "Larafony Team"
+        }
+    ],
+    "require": {
+        "php": "^8.6",
+        "larafony/core": "^3.0",
+        "monolog/monolog": "^3.8"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.4",
+        "phpstan/phpstan": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Larafony\\Log\\Monolog\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Larafony\\Log\\Monolog\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "analyse": "vendor/bin/phpstan analyse src --level=8"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
